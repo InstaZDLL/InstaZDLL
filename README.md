@@ -28,12 +28,6 @@ Independent developer shipping open source desktop apps, self-hosted servers and
 - **[Passphrase](https://www.passphrase.ch/)** — Memorable French passphrases, entropy scored, with a public API.
 - **[RiskFlow](https://github.com/InstaZDLL/RiskFlow)** — Native Windows risk analysis: matrices, register, heat-map. Fully offline.
 
-### Side projects
-
-- **[Advanced Download Manager](https://github.com/InstaZDLL/advanced-download-manager)** — Self-hosted downloader for YouTube, X, Instagram, HLS and direct files.
-- **[plume-tui](https://github.com/InstaZDLL/plume-tui)** — Instagram and X, right in your terminal.
-- **[wp-splendid](https://github.com/InstaZDLL/wp-splendid)** — Hardened, self-hosted WordPress on Docker or Podman Compose.
-
 ### Open source contributions
 
 - **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF/pull/5855)** — Added an RFC 3161 PDF timestamp tool to the #1 PDF app on GitHub.
