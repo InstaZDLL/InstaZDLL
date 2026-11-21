@@ -32,7 +32,7 @@ Independent developer shipping open source desktop apps, self-hosted servers and
 
 - **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF/pull/5855)** — Added an RFC 3161 PDF timestamp tool to the #1 PDF app on GitHub.
 - **[BentoPDF](https://github.com/alam00000/bentopdf/pull/576)** — Added a Timestamp PDF tool (RFC 3161) to the privacy-first PDF toolkit.
-- **[OmniGet](https://getomniget.com/)** — Contributor to the desktop downloader for 1,000+ sites — paste a link, get the file.
+- **[OmniGet](https://github.com/tonhowtf/omniget/pulls?q=is%3Apr+author%3AInstaZDLL+is%3Amerged)** — Contributor to the desktop downloader for 1,000+ sites — paste a link, get the file.
 
 ---
 
