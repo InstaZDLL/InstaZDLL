@@ -24,6 +24,7 @@ Independent developer shipping open source desktop apps, self-hosted servers and
 ### Also in production
 
 - **[Resona](https://github.com/InstaZDLL/resona)** — Record Spotify on Windows — one tagged file per track, checked bit-perfect.
+- **[edownloader](https://github.com/InstaZDLL/edownloader)** *(early)* — Paste a link, press Enter: videos, music, files and magnets from 1,800+ sites.
 - **[TPI Flow](https://tpiflow.ch/)** — Plan, document and track your TPI: Gantt, Kanban, journal, risks.
 - **[Passphrase](https://www.passphrase.ch/)** — Memorable French passphrases, entropy scored, with a public API.
 - **[RiskFlow](https://github.com/InstaZDLL/RiskFlow)** — Native Windows risk analysis: matrices, register, heat-map. Fully offline.
