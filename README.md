@@ -17,15 +17,16 @@ Independent developer shipping open source desktop apps, self-hosted servers and
 [![Stars](https://img.shields.io/github/stars/InstaZDLL/WaveFlow?color=10b981)](https://github.com/InstaZDLL/WaveFlow)
 
 - **[WaveFlow Server](https://waveflow.app/server)** — Your own music server, in one Rust binary — web player built in.
+- **[WaveFlow for Home Assistant](https://github.com/InstaZDLL/waveflow-home-assistant)** — Your WaveFlow Server inside Home Assistant, with the web player in the sidebar.
 - **[QuickPlay](https://waveflow.app/quickplay)** — Double-click a song and just listen. Opens in under 300 ms.
 - **[Tempora](https://waveflow.app/tempora)** *(early preview)* — Tap along with a song, get lyrics that light up word by word.
-- **[WaveFlow Mobile](https://waveflow.app/mobile)** *(in development)* — Native Android and iPhone apps, streaming from your own server.
+- **[WaveFlow Mobile](https://waveflow.app/mobile)** *(in development)* — Native Android and iPhone apps, for the music on your phone and on your own server.
 
 ### Also in production
 
-- **[Resona](https://github.com/InstaZDLL/resona)** — Record Spotify on Windows — one tagged file per track, checked bit-perfect.
+- **[Resona](https://github.com/InstaZDLL/resona)** — Record Spotify and Apple Music on Windows — one tagged file per track, checked bit-perfect.
 - **[edownloader](https://github.com/InstaZDLL/edownloader)** *(early)* — Paste a link, press Enter: videos, music, files and magnets from 1,800+ sites.
-- **[TPI Flow](https://tpiflow.ch/)** — Plan, document and track your TPI: Gantt, Kanban, journal, risks.
+- **[TPI Flow](https://tpiflow.ch/)** — Plan, document and track your TPI offline, on Windows and Linux: Gantt, Kanban, journal, risks.
 - **[Passphrase](https://www.passphrase.ch/)** — Memorable French passphrases, entropy scored, with a public API.
 - **[RiskFlow](https://github.com/InstaZDLL/RiskFlow)** — Native Windows risk analysis: matrices, register, heat-map. Fully offline.
 
