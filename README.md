@@ -41,10 +41,10 @@ Independent developer shipping open source desktop apps, self-hosted servers and
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=InstaZDLL&langs_count=5&layout=compact&hide_border=true&hide_title=true&theme=transparent&text_color=8b949e" alt="Most used languages">
+      <img src="https://raw.githubusercontent.com/InstaZDLL/InstaZDLL/stats/top-langs.svg" alt="Most used languages">
     </td>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=InstaZDLL&show_icons=true&hide_border=true&line_height=35&hide_title=true&theme=transparent&text_color=8b949e&icon_color=10b981&ring_color=10b981" alt="GitHub stats">
+      <img src="https://raw.githubusercontent.com/InstaZDLL/InstaZDLL/stats/stats.svg" alt="GitHub stats">
     </td>
   </tr>
 </table>
